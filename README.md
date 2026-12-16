@@ -1,3 +1,3 @@
 # tableauportbr
 
-👉 Click here for my Tableau portfolio https://public.tableau.com/shared/7W8JTS8ZX?:display_count=n&:origin=viz_share_link
+👉 Click here for full portfolio https://drive.google.com/drive/folders/1QHVsH1iRhvLk217G56-69aBe1KW2FS6O?usp=sharing
